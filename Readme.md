@@ -85,3 +85,5 @@ You should get something like:
 The part with '/dev/md0' is confirmation thet it boots from the RAID partition.
 
 ## Next Steps
+
+Still considering this idea. Perhaps there is a better one.
